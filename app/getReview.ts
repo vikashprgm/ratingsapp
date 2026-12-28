@@ -160,6 +160,19 @@ export const categoryReviews: Record<string, string[]> = {
     "A refreshing retreat that leaves you rejuvenated and polished.",
     "Punctual appointments with soothing herbal teas served on arrival."
   ],
+  "Unisex Salon": [
+    "Got my haircut and styling done here—the stylists really listen and nail the look every time.",
+    "Amazing skin treatment and facial! My skin feels so fresh, glowing, and hydrated.",
+    "Booked them for bridal makeup and the finish was flawless, natural, and lasted all night.",
+    "Obsessed with their nail art! Clean cuticle work and super creative, long-lasting designs.",
+    "Best place for a natural-looking hair patch—comfortable fit, seamless blending, and a huge confidence boost.",
+    "Great unisex salon for both men and women; super welcoming vibe and skilled professionals.",
+    "The party makeup was subtle yet glamorous, using genuine products that suited my skin tone.",
+    "Super hygienic setup, polite staff, and top-notch hair and grooming services.",
+    "From hair spa to skincare, every service feels relaxing and delivers visible results.",
+    "Professional makeup artists who took their time with hair, draping, and detailing for our wedding function.",
+    "A true one-stop studio for hair, skin, makeup, and nails with fair, transparent pricing."
+  ],
   Gyms: [
     "State-of-the-art equipment and the trainers are very motivating.",
     "Clean locker rooms and spacious workout floor layout.",
@@ -347,6 +360,16 @@ export const categoryTags: Record<string, Tag[]> = {
     { emoji: "💸", label: "Great Value" },
     { emoji: "🧴", label: "Premium Products" },
     { emoji: "⏰", label: "Punctual Service" },
+  ],
+  "Unisex Salon": [
+    { emoji: "✂️", label: "Hair Styling" },
+    { emoji: "✨", label: "Glowing Skin Care" },
+    { emoji: "💄", label: "Flawless Makeup" },
+    { emoji: "💅", label: "Creative Nail Art" },
+    { emoji: "💇", label: "Natural Hair Patch" },
+    { emoji: "👰", label: "Bridal Makeup" },
+    { emoji: "👫", label: "Unisex Studio" },
+    { emoji: "🧼", label: "Hygienic & Pro" },
   ],
   Gyms: [
     { emoji: "🏋️", label: "Top Equipment" },
