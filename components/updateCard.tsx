@@ -27,6 +27,7 @@ const categories = [
   "Handicrafts",
   "Bookstores",
   "Salons & Spas",
+  "Unisex Salon",
   "Gyms",
   "Eye Doctor & Eyewear",
   "Tattoo Shop",
@@ -73,7 +74,7 @@ export function UpdateCard({
                 <Label htmlFor="store-name">New name</Label>
                 <Input
                   id="store-name"
-                  type="text" // changed from email to text
+                  type="text"
                   placeholder="Prince Sports Wear"
                   required
                   onChange={(e) => setName(e.target.value)}
